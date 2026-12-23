@@ -1,0 +1,1003 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成crm免费版_成CRM软件免费下载_成crm小型企业客户管理</title>
+<meta name="description" content="成crm免费版提供客户资料管理、销售跟进、合同回款与团队协作功能，适合中小团队快速落地客户管理体系，界面清爽上手快。">
+<meta name="keywords" content="成crm免费版,成CRM软件免费下载,成crm小型企业客户管理,免费CRM系统">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example-crm.cn/">
+<meta property="og:title" content="成crm免费版_成CRM软件免费下载_成crm小型企业客户管理">
+<meta property="og:description" content="成crm免费版聚焦客户全生命周期管理，免费开放核心模块，帮助中小团队建立可复用的销售流程。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "成crm免费版",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web, iOS, Android",
+  "description": "成crm免费版是一款面向中小团队的客户关系管理软件，提供客户资料、商机跟进、合同回款与协同办公能力。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "ratingCount": "2361"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "成CRM",
+    "url": "https://www.example-crm.cn/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#14504d;
+  --brand-light:#e3f2f1;
+  --accent:#e08a3c;
+  --accent-light:#fdf1e4;
+  --ink:#1d2b31;
+  --ink-soft:#4a5b62;
+  --line:#dbe5e4;
+  --bg:#f5f9f8;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,80,77,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.2rem}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 1.2rem;max-width:var(--max);margin:0 auto}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-dark);white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#3aa39c);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,111,107,.35);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-cta{
+  background:var(--accent);color:#fff !important;padding:.5rem 1rem;border-radius:9px;font-weight:700;
+}
+.nav-cta:hover{background:#c8762c;color:#fff !important}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:var(--white);border-radius:10px;cursor:pointer;position:relative;
+}
+.burger span{
+  position:absolute;left:50%;transform:translateX(-50%);width:20px;height:2px;background:var(--brand-dark);border-radius:2px;
+  transition:.25s;
+}
+.burger span:nth-child(1){top:14px}
+.burger span:nth-child(2){top:21px}
+.burger span:nth-child(3){top:28px}
+.burger[aria-expanded="true"] span:nth-child(1){top:21px;transform:translateX(-50%) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){top:21px;transform:translateX(-50%) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(224,138,60,.16),transparent 62%),
+    linear-gradient(160deg,#0f4a47 0%,#1f6f6b 52%,#2b8d86 100%);
+  color:#eafcf9;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.8rem,6vw,4.4rem);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:#ffd9ab}
+.hero-lead{font-size:1.06rem;color:#cdeae7;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.4rem;border-radius:11px;
+  font-weight:700;font-size:.98rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,138,60,.35)}
+.btn-primary:hover{background:#c8762c;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.55rem;color:#ffd9ab;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#b6dedb}
+.hero-visual{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:20px;
+  padding:1rem;box-shadow:0 20px 50px rgba(0,0,0,.22);backdrop-filter:blur(6px);
+}
+.hero-visual img{border-radius:14px;width:100%}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-light);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-soft)}
+.bg-white{background:var(--white)}
+.bg-alt{background:linear-gradient(180deg,#eef6f5,#f7fbfa)}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  position:relative;height:100%;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdedb}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;
+  background:var(--brand-light);color:var(--brand-dark);margin-bottom:.85rem;
+}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:0}
+.card .tags{margin-top:.9rem;display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{
+  font-size:.76rem;background:var(--bg);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.14rem .55rem;border-radius:999px;
+}
+.tag.accent{background:var(--accent-light);border-color:#f2d7ba;color:#a55d19}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border-radius:11px;border:1px solid var(--line);
+  background:var(--white);font-size:.94rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,107,.14)}
+.search-box::before{content:"🔍";position:absolute;left:.7rem;top:50%;transform:translateY(-50%);font-size:.86rem;opacity:.6}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;font-weight:600;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;padding:1.2rem;text-align:center;color:var(--ink-soft);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+
+/* Showcase / article list */
+.article-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.article-card img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.article-card:hover img{transform:scale(1.05)}
+.article-card .body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.article-card .meta{font-size:.78rem;color:var(--ink-soft);margin-bottom:.45rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.article-card p{color:var(--ink-soft);font-size:.92rem;flex:1}
+.card-actions{display:flex;gap:.55rem;margin-top:.9rem;align-items:center;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:9px;padding:.36rem .7rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);font-weight:600;display:inline-flex;gap:.3rem;align-items:center;
+  transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.mini-btn.liked{color:#c0392b;border-color:#f0bcb5;background:#fdeeec}
+.mini-btn.saved{color:#a55d19;border-color:#f2d7ba;background:var(--accent-light)}
+.mini-btn.copied{color:var(--brand-dark);border-color:#bfdedb;background:var(--brand-light)}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{background:var(--white);border-radius:var(--radius);padding:1.3rem 1.2rem;border:1px solid var(--line);position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.88rem;
+  box-shadow:0 4px 12px rgba(31,111,107,.3);
+}
+.step h3{margin-top:.6rem;font-size:1.02rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* Compare table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--white)}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.93rem;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700}
+tbody tr:hover{background:#f8fcfb}
+td:first-child{font-weight:600}
+.ok{color:#1f8a5b;font-weight:700}
+.no{color:#a0aeb2}
+
+/* FAQ */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--bg)}
+.faq-q .plus{font-size:1.2rem;color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#eafcf9;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:0 20px 44px rgba(20,80,77,.24);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#c9eae7;max-width:40rem;margin:0 auto 1.3rem}
+.cta-form{display:flex;gap:.6rem;max-width:460px;margin:0 auto;flex-wrap:wrap;justify-content:center}
+.cta-form input{
+  flex:1 1 220px;padding:.75rem 1rem;border-radius:11px;border:none;font-size:.95rem;color:var(--ink);
+}
+.cta-form input:focus{outline:3px solid rgba(255,217,171,.7)}
+.form-tip{font-size:.84rem;color:#bfe5e1;margin-top:.8rem;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#123a38;color:#a9cfcc;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#eafcf9;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#a9cfcc;font-size:.92rem}
+.site-footer a:hover{color:#ffd9ab}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:200;
+  background:var(--brand-dark);color:#eafcf9;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,42,40,.55);z-index:180;display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--white);border-radius:18px;max-width:520px;width:100%;padding:1.5rem 1.4rem;max-height:86vh;overflow-y:auto;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.5rem}
+.modal .close{float:right;border:none;background:var(--bg);border-radius:9px;width:34px;height:34px;cursor:pointer;font-size:1rem;color:var(--ink-soft)}
+.modal .close:hover{background:var(--brand-light);color:var(--brand-dark)}
+.modal label{display:block;font-size:.88rem;font-weight:600;margin:.8rem 0 .3rem;color:var(--ink-soft)}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.93rem;font-family:inherit;color:var(--ink);
+}
+.modal textarea{min-height:88px;resize:vertical}
+.modal .actions{display:flex;gap:.6rem;margin-top:1.2rem;justify-content:flex-end}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 26px rgba(31,111,107,.4);
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-visual{order:-1}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 18px 30px rgba(20,80,77,.12);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.2rem}
+  .nav a{padding:.7rem .8rem}
+  .nav-cta{text-align:center}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.3rem}
+  .footer-grid{grid-template-columns:1fr}
+  .wrap{padding:0 1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="成crm免费版 首页">
+      <span class="logo-mark" aria-hidden="true">成</span>
+      <span>成crm免费版</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#scenes">适用场景</a></li>
+        <li><a href="#insights">实践解读</a></li>
+        <li><a href="#compare">免费版对比</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#start">立即体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker" style="display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:#ffd9ab;background:rgba(255,255,255,.14);padding:.25rem .7rem;border-radius:999px;margin-bottom:.8rem">免费开放 · 无需信用卡</span>
+      <h1>成crm免费版，让<em>客户资源</em>真正沉淀下来</h1>
+      <p class="hero-lead">成crm免费版把客户建档、跟进记录、商机推进、合同回款与团队协作整合进同一个工作台。无需复杂部署，注册即可使用，适合初创团队、小型企业以及正在从表格转向系统化管理的销售组织。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#start">免费开通成crm免费版</a>
+        <a class="btn btn-ghost" href="#features">查看功能清单</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>0 元</b><span>起步即免费</span></div>
+        <div><b>5 分钟</b><span>完成账号初始化</span></div>
+        <div><b>30+</b><span>常用业务字段模板</span></div>
+        <div><b>99.95%</b><span>服务可用性目标</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=70" alt="成crm免费版客户管理数据看板界面效果" width="900" height="600" loading="eager">
+    </div>
+  </div>
+</section>
+
+<section id="features" class="bg-white">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">核心功能</span>
+      <h2>成crm免费版包含哪些可直接使用的模块</h2>
+      <p>免费版并不是被大幅裁剪的体验版，而是保留了销售团队日常运转最关键的几条主链路。下面的模块在成crm免费版中全部开放，团队可以直接围绕它们搭建自己的客户管理流程。</p>
+    </div>
+    <div class="grid-3" id="featureList">
+      <article class="card reveal">
+        <div class="ico" aria-hidden="true">📇</div>
+        <h3>客户资料中心</h3>
+        <p>统一沉淀客户名称、联系人、来源渠道、行业与规模等基础信息，支持自定义字段与标签分组。重复客户在录入时会被提示，减少同一客户多条记录造成的混乱。</p>
+        <div class="tags"><span class="tag">自定义字段</span><span class="tag">重复提醒</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="ico" aria-hidden="true">📈</div>
+        <h3>商机与销售漏斗</h3>
+        <p>按初步接洽、需求确认、方案报价、商务谈判、成交五个阶段管理商机，阶段停留时长自动统计。管理者可以直观看到每个阶段的转化情况与卡点所在。</p>
+        <div class="tags"><span class="tag">阶段看板</span><span class="tag">转化率</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="ico" aria-hidden="true">✅</div>
+        <h3>跟进任务与提醒</h3>
+        <p>每次沟通后生成待办与下次跟进时间，到期前通过站内与邮件提示。任务可指派给团队成员，避免客户长时间无人回应导致的流失。</p>
+        <div class="tags"><span class="tag">到期提醒</span><span class="tag">任务指派</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="ico" aria-hidden="true">📄</div>
+        <h3>合同与回款台账</h3>
+        <p>合同信息、签约金额、回款计划与实收记录集中管理，逾期回款自动标红。财务与销售共享同一份数据，减少反复核对台账的时间成本。</p>
+        <div class="tags"><span class="tag">回款提醒</span><span class="tag">台账同步</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="ico" aria-hidden="true">👥</div>
+        <h3>团队协作与权限</h3>
+        <p>支持按角色分配数据可见范围，销售只看自己的客户，主管可查看团队全量数据。客户可共享给协作同事，交接客户时历史跟进记录完整保留。</p>
+        <div class="tags"><span class="tag">角色权限</span><span class="tag">客户转交</span></div>
+      </article>
+      <article class="card reveal">
+        <div class="ico" aria-hidden="true">📊</div>
+        <h3>数据报表与分析</h3>
+        <p>内置客户来源分析、销售业绩排行、跟进活跃度等常用报表。支持按时间区间筛选并导出数据，方便团队在周会与月度复盘中直接引用。</p>
+        <div class="tags"><span class="tag">报表导出</span><span class="tag">业绩排行</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="scenes" class="bg-alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">适用场景</span>
+      <h2>成crm免费版适合哪些团队与业务形态</h2>
+      <p>不同规模的团队对客户管理的诉求差异很大。成crm免费版在设计时兼顾了轻量与完整，下面几类组织往往能在较短时间内获得明显收益。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card reveal">
+        <div class="ico" aria-hidden="true">🚀</div>
+        <h3>初创公司与创业团队</h3>
+        <p>人员少、流程未固化，最需要的是快速把客户信息集中起来。成crm免费版上手成本低，创始人可以在半天内完成字段调整，让销售当天就把客户录进来，避免线索散落在个人手机和聊天记录中。</p>
+      </article>
+      <article class="card reveal">
+        <div class="ico" aria-hidden="true">🏬</div>
+        <h3>小型企业销售部门</h3>
+        <p>三到二十人的销售团队，既有跟进管理需求，也需要主管掌握整体进度。免费版的团队权限与业绩报表能支撑日常周报与月度复盘，同时支持导出数据配合内部考核。</p>
+      </article>
+      <article class="card reveal">
+        <div class="ico" aria-hidden="true">🤝</div>
+        <h3>渠道与代理业务</h3>
+        <p>渠道客户数量多、跟进周期长，容易出现对接人变动导致信息断层。通过客户转交与完整跟进记录，新任对接人可以迅速了解客户历史，减少重复沟通带来的摩擦。</p>
+      </article>
+      <article class="card reveal">
+        <div class="ico" aria-hidden="true">🧾</div>
+        <h3>项目型服务与咨询机构</h3>
+        <p>商机到合同链路较长，报价与方案版本多。商机阶段记录与合同台账联动，让每个项目的报价历史与回款节点清晰可查，方便项目交付与财务协同。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="insights">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">实践解读</span>
+      <h2>客户管理与成crm免费版落地经验分享</h2>
+      <p>这里整理了团队在使用成crm免费版过程中积累的实践心得，内容围绕客户资料规范、跟进节奏、数据复盘等主题。可以通过下方搜索与标签筛选快速定位感兴趣的文章。</p>
+    </div>
+
+    <div class="toolbar reveal">
+      <div class="search-box">
+        <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px">搜索文章</label>
+        <input id="searchInput" type="search" placeholder="搜索标题或关键词，如：跟进、回款、权限" autocomplete="off">
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="文章标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="客户资料" type="button">客户资料</button>
+        <button class="chip" data-filter="跟进管理" type="button">跟进管理</button>
+        <button class="chip" data-filter="数据复盘" type="button">数据复盘</button>
+        <button class="chip" data-filter="团队协作" type="button">团队协作</button>
+      </div>
+    </div>
+
+    <div class="grid-3" id="articleList">
+      <article class="card article-card reveal" data-cat="客户资料">
+        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=70" alt="团队成员在成crm免费版中整理客户资料卡片的场景" loading="lazy" width="800" height="450">
+        <div class="body">
+          <div class="meta"><span>客户资料</span><span>2026-11-28</span></div>
+          <h3>客户字段到底该建多少：先画流程再定字段</h3>
+          <p>很多团队一上手就把成crm免费版的客户字段加到二三十个，结果销售录入意愿下降。更稳妥的做法是先梳理三条核心流程，每个流程只保留必需字段，其余信息通过跟进记录补充。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" aria-label="点赞">👍 <span class="count">128</span></button>
+            <button class="mini-btn save" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-title="客户字段到底该建多少">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-card reveal" data-cat="跟进管理">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="销售人员在成crm免费版中设置客户下次跟进提醒" loading="lazy" width="800" height="450">
+        <div class="body">
+          <div class="meta"><span>跟进管理</span><span>2026-11-22</span></div>
+          <h3>把跟进提醒变成习惯的三步做法</h3>
+          <p>跟进不是靠记忆，而是靠机制。第一步在每次沟通结束后立刻写入下次跟进时间，第二步把到期任务集中到每周固定时间统一处理，第三步对超期未跟进的客户设置主管可见标记。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" aria-label="点赞">👍 <span class="count">96</span></button>
+            <button class="mini-btn save" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-title="把跟进提醒变成习惯的三步做法">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-card reveal" data-cat="数据复盘">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="使用成crm免费版报表分析销售漏斗转化率" loading="lazy" width="800" height="450">
+        <div class="body">
+          <div class="meta"><span>数据复盘</span><span>2026-11-16</span></div>
+          <h3>销售复盘看哪三个数：来源、周期与转化</h3>
+          <p>复盘不需要堆报表。关注客户来源能判断投放与转介绍的真实贡献，关注商机阶段停留周期能发现流程瓶颈，关注阶段间转化率则帮助判断方案与报价环节的改进空间。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" aria-label="点赞">👍 <span class="count">154</span></button>
+            <button class="mini-btn save" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-title="销售复盘看哪三个数">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-card reveal" data-cat="团队协作">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="销售主管在成crm免费版中分配团队成员客户权限" loading="lazy" width="800" height="450">
+        <div class="body">
+          <div class="meta"><span>团队协作</span><span>2026-11-09</span></div>
+          <h3>客户转交时最容易丢的三类信息</h3>
+          <p>客户交接往往只传了基础资料，却漏掉决策人偏好、历史报价版本与未兑现承诺。建议在成crm免费版的跟进记录中设置固定模板，交接前由原负责人按模板补齐，再完成转交操作。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" aria-label="点赞">👍 <span class="count">72</span></button>
+            <button class="mini-btn save" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-title="客户转交时最容易丢的三类信息">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-card reveal" data-cat="客户资料">
+        <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="成crm免费版客户标签分组与重复客户提示功能" loading="lazy" width="800" height="450">
+        <div class="body">
+          <div class="meta"><span>客户资料</span><span>2026-11-03</span></div>
+          <h3>用标签替代自建分类，让客户筛选更灵活</h3>
+          <p>固定分类容易随着业务变化而失效，标签则更灵活。在成crm免费版里给客户打上行业、来源、意向等级等标签，后续筛选时用组合条件即可，不必反复调整系统结构。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" aria-label="点赞">👍 <span class="count">88</span></button>
+            <button class="mini-btn save" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-title="用标签替代自建分类">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-card reveal" data-cat="跟进管理">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="在成crm免费版中查看商机阶段转化与停留时长" loading="lazy" width="800" height="450">
+        <div class="body">
+          <div class="meta"><span>跟进管理</span><span>2026-10-27</span></div>
+          <h3>商机阶段设置：五个阶段比十个更好用</h3>
+          <p>阶段过细会让销售频繁拖动卡片，反而增加负担。建议把阶段控制在五个左右，并为每个阶段写明进入条件，例如报价阶段必须已完成需求确认并提交书面方案。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" aria-label="点赞">👍 <span class="count">110</span></button>
+            <button class="mini-btn save" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-title="商机阶段设置">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的内容，换个关键词或选择其他标签试试。</p>
+  </div>
+</section>
+
+<section class="bg-white">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">启动路径</span>
+      <h2>四步完成成crm免费版的团队上线</h2>
+      <p>从注册到团队正式使用，通常只需要一个下午。按下面的顺序推进，可以让成crm免费版的落地更平稳，减少中途返工。</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>注册并创建团队空间</h3><p>填写团队名称与管理员信息后即可进入工作台，系统会自动生成基础客户字段与默认销售阶段，可先按默认配置直接试用。</p></div>
+      <div class="step reveal"><h3>调整字段与标签</h3><p>结合自身业务，删掉用不上的字段，补充渠道、意向等级等常用标签。建议先与团队成员确认录入规范，避免后续大量清洗数据。</p></div>
+      <div class="step reveal"><h3>导入历史客户数据</h3><p>把原有的表格整理成统一模板后批量导入，导入前先做去重处理。历史跟进记录可选取近三个月的重点客户补录，保证交接连续性。</p></div>
+      <div class="step reveal"><h3>设定提醒与复盘节奏</h3><p>约定每周固定时间检查超期跟进任务，每月导出报表进行复盘。把成crm免费版中的任务提醒与团队例会结合起来，形成稳定习惯。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="compare" class="bg-alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">版本对比</span>
+      <h2>成crm免费版与标准版的差异说明</h2>
+      <p>免费版覆盖了绝大部分日常客户管理需求。当团队规模扩大、协作深度增加时，可以根据实际需要再考虑升级，升级过程数据不会丢失。</p>
+    </div>
+    <div class="table-wrap reveal">
+      <table>
+        <caption class="visually-hidden" style="position:absolute;left:-9999px">成crm免费版与标准版功能对比</caption>
+        <thead>
+          <tr><th scope="col">功能项</th><th scope="col">成crm免费版</th><th scope="col">标准版</th><th scope="col">说明</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>客户资料管理</td><td class="ok">支持</td><td class="ok">支持</td><td>免费版包含自定义字段与标签分组</td></tr>
+          <tr><td>商机与销售漏斗</td><td class="ok">支持</td><td class="ok">支持</td><td>免费版支持五个阶段的自定义设置</td></tr>
+          <tr><td>跟进任务与提醒</td><td class="ok">支持</td><td class="ok">支持</td><td>站内与邮件提醒均在免费版开放</td></tr>
+          <tr><td>合同与回款台账</td><td class="ok">支持</td><td class="ok">支持</td><td>逾期回款标记功能免费版可用</td></tr>
+          <tr><td>团队成员数量</td><td>最多 10 人</td><td>不限</td><td>免费版按团队人数设置上限</td></tr>
+          <tr><td>数据报表导出</td><td>每月 5 次</td><td class="ok">不限次数</td><td>日常复盘需求一般足够</td></tr>
+          <tr><td>操作日志审计</td><td class="no">不包含</td><td class="ok">支持</td><td>标准版提供完整操作留痕</td></tr>
+          <tr><td>开放接口对接</td><td class="no">不包含</td><td class="ok">支持</td><td>需要与外部系统打通时再升级</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="bg-white">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">常见问题</span>
+      <h2>关于成crm免费版的集中解答</h2>
+      <p>下面汇总了团队在咨询与使用成crm免费版时最常问到的问题，点击标题即可展开查看详细说明。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">成crm免费版真的可以长期免费使用吗？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>可以。成crm免费版面向中小团队开放核心客户管理功能，不设试用期，也不需要绑定支付方式。只有在团队人数超过免费版上限或需要审计、接口等进阶能力时，才需要考虑升级到标准版。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">从表格迁移到成crm免费版麻烦吗？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>不麻烦。系统提供标准的客户导入模板，把表格中的客户名称、联系人、电话、来源等列对应到模板列即可批量导入。导入过程会提示重复数据，建议先做一次去重，历史跟进记录可选择重点客户补录。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">数据安全与权限如何保障？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>成crm免费版支持按角色设置数据可见范围，销售默认只能查看自己负责的客户，主管可查看团队数据。数据传输与存储均采用加密方式，并支持定期备份，管理员可随时导出团队数据保留本地副本。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">手机端可以使用吗？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>支持。成crm免费版提供网页端与移动端访问，销售人员外出拜访时可以随时查看客户资料、补录跟进记录并设置下次提醒，桌面端与手机端数据实时同步。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button" aria-expanded="false">升级版本后原有数据会保留吗？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>会完整保留。升级只是在原团队空间上开放更多功能与配额，客户资料、商机记录、合同台账与跟进历史都不需要重新导入，团队成员也无需重新注册。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <h2>现在开通成crm免费版，今天就管起你的客户</h2>
+      <p>填写常用邮箱即可创建团队空间，系统会自动初始化客户字段与销售阶段。你也可以先预约演示，由顾问结合团队业务给出字段与流程建议。</p>
+      <form class="cta-form" id="ctaForm" novalidate>
+        <label class="visually-hidden" for="emailInput" style="position:absolute;left:-9999px">邮箱</label>
+        <input id="emailInput" type="email" placeholder="输入常用邮箱，例如 name@company.com" required>
+        <button class="btn btn-primary" type="submit">免费开通</button>
+      </form>
+      <p class="form-tip" id="formTip" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#eafcf9;margin-bottom:.7rem">
+          <span class="logo-mark" aria-hidden="true">成</span><span>成crm免费版</span>
+        </div>
+        <p style="font-size:.92rem">成crm免费版专注于中小团队客户关系管理，通过清晰的客户资料、商机跟进与回款台账，帮助销售组织建立可持续的客户管理机制。</p>
+      </div>
+      <div>
+        <h3>产品功能</h3>
+        <ul>
+          <li><a href="#features">客户资料中心</a></li>
+          <li><a href="#features">商机与销售漏斗</a></li>
+          <li><a href="#features">跟进任务提醒</a></li>
+          <li><a href="#compare">版本功能对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用指南</h3>
+        <ul>
+          <li><a href="#scenes">适用团队场景</a></li>
+          <li><a href="#insights">落地实践解读</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#start">免费开通体验</a></li>
+          <li><a href="#start">预约产品演示</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 成crm免费版 · 客户关系管理与销售跟进系统</span>
+      <span>关键词：成crm免费版 / 成CRM软件免费下载 / 小型企业客户管理</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">预约成crm免费版演示</h3>
+    <p style="font-size:.92rem;color:#4a5b62">留下联系方式，顾问会在一个工作日内与你沟通，结合团队业务给出字段与流程配置建议。</p>
+    <form id="modalForm" novalidate>
+      <label for="mName">姓名</label>
+      <input id="mName" type="text" placeholder="请输入您的姓名" required>
+      <label for="mCompany">团队或公司名称</label>
+      <input id="mCompany" type="text" placeholder="例如：某某科技有限公司">
+      <label for="mPhone">联系电话</label>
+      <input id="mPhone" type="tel" placeholder="请输入手机号">
+      <label for="mNeed">当前最想解决的问题</label>
+      <select id="mNeed">
+        <option>客户资料分散难查找</option>
+        <option>销售跟进易遗忘</option>
+        <option>合同回款台账混乱</option>
+        <option>团队业绩缺乏数据支撑</option>
+      </select>
+      <div class="actions">
+        <button type="button" class="mini-btn" id="modalCancel">取消</button>
+        <button type="submit" class="btn btn-primary" style="padding:.6rem 1.2rem">提交预约</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 滚动显现 + 导航高亮 */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  var sections = ['features','scenes','insights','compare','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  function highlightNav(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').slice(1);
+      if(href === current && !a.classList.contains('nav-cta')){
+        a.classList.add('active');
+      } else if(!a.classList.contains('nav-cta')){
+        a.classList.remove('active');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    highlightNav();
+  }
+  window.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+  toTop.addEventListener('click', function(){ window.scrollTo({ top:0, behavior:'smooth' }); });
+
+  /* 关键词搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      if(matchCat && matchKw){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('#articleList .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.count');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.toggle('liked')){
+        span.textContent = n + 1;
+        showToast('已点赞，感谢支持');
+      } else {
+        span.textContent = n - 1;
+      }
+    });
+  });
+
+  document.querySelectorAll('#articleList .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.innerHTML = '★ 已收藏';
+        showToast('已加入收藏，方便后续查看');
+      } else {
+        btn.innerHTML = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  document.querySelectorAll('#articleList .copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '';
+      var url = window.location.origin + window.location.pathname + '#insights';
+      var originHtml = btn.innerHTML;
+      var done = function(){
+        btn.classList.add('copied');
+        btn.innerHTML = '✓ 已复制';
+        showToast('链接已复制：' + title);
+        setTimeout(function(){
+          btn.classList.remove('copied');
+          btn.innerHTML = originHtml;
+        }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+      } else {
+        fallbackCopy(url, done);
+      }
+    });
+  });
+
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e) {}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 开通表单反馈 */
+  var ctaForm = document.getElementById('ctaForm');
+  var emailInput = document.getElementById('emailInput');
+  var formTip = document.getElementById('formTip');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (emailInput.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formTip.textContent = '请输入有效的邮箱地址，例如 name@company.com';
+      formTip.style.color = '#ffd9ab';
+      emailInput.focus();
+      return;
+    }
+    formTip.textContent = '提交成功，开通指引已发送至 ' + v + '，请查收邮件。';
+    formTip.style.color = '#bfe5e1';
+    emailInput.value = '';
+    showToast('成crm免费版开通申请已提交');
+  });
+
+  /* 预约演示弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalForm = document.getElementById('modalForm');
+  function openModal(){
+    modalMask.classList.add('show');
+    var f = document.getElementById('mName');
+    if(f) f.focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.querySelectorAll('a[href="#start"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var isCtaBtn = a.classList.contains('btn-primary') || a.classList.contains('nav-cta') || a.textContent.indexOf('预约') > -1;
+      if(isCtaBtn){
+        e.preventDefault();
+        if(a.textContent.indexOf('预约') > -1){ openModal(); }
+        else {
+          document.getElementById('start').scrollIntoView({ behavior:'smooth' });
+          emailInput.focus();
+        }
+      }
+    });
+  });
+  modalClose.addEventListener('click', closeModal);
+  modalCancel.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = (document.getElementById('mName').value || '').trim();
+    if(!name){
+      showToast('请先填写您的姓名');
+      document.getElementById('mName').focus();
+      return;
+    }
+    closeModal();
+    showToast('预约已提交，顾问将尽快与您联系');
+    modalForm.reset();
+  });
+
+  /* 键盘无障碍：chips 区域支持回车 */
+  document.getElementById('filters').addEventListener('keydown', function(e){
+    if(e.key === 'Enter' || e.key === ' '){
+      if(e.target.classList.contains('chip')){ e.preventDefault(); e.target.click(); }
+    }
+  });
+})();
+</script>
+</body>
+</html>
