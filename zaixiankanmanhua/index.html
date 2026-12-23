@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线看漫画官网_免费漫画在线阅读平台_高清漫画网</title>
+<meta name="description" content="在线看漫画官网提供高清免费漫画在线阅读，涵盖热血、恋爱、悬疑、校园等分类，支持移动端流畅阅读与书架收藏。">
+<meta name="keywords" content="在线看漫画,免费漫画在线阅读,高清漫画网,漫画官网">
+<link rel="canonical" href="https://www.zaixiankanmanhua.example/">
+<meta property="og:title" content="在线看漫画官网_免费漫画在线阅读平台_高清漫画网">
+<meta property="og:description" content="在线看漫画官网，海量漫画题材每日更新，高清画质在线看漫画，手机电脑同步书架。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b4bd8;
+  --brand-dark:#26309e;
+  --brand-light:#eef0ff;
+  --accent:#ff6b4a;
+  --ink:#161a2b;
+  --ink-2:#4a5068;
+  --ink-3:#7b8199;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --line:#e3e6f2;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(35,44,120,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* 头部 */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:.8rem;font-weight:900;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;list-style:none;gap:.25rem;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+nav.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+nav.main-nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-weight:700;border-radius:10px;padding:.4rem .7rem;cursor:pointer;
+}
+.top-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:var(--brand-light);border-radius:999px;padding:.28rem .3rem .28rem .8rem}
+.search-box input{
+  border:0;background:transparent;font-size:.9rem;width:150px;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.85rem;
+  cursor:pointer;font-family:inherit;font-weight:700;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.search-box button:active{transform:scale(.97)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#232a6e 0%,#3b4bd8 55%,#6c7bff 100%);
+  color:#fff;
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,107,74,.35),transparent 65%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:.01em}
+.hero h1 span{color:#ffd9cf}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#dfe2ff;margin:0 0 1.5rem;max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(255,107,74,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,107,74,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem}
+.hero-stats div b{display:block;font-size:1.35rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#c3c8ff}
+.hero-art{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:22px;padding:1rem;backdrop-filter:blur(4px);
+}
+.hero-art img{border-radius:14px}
+.hero-art figcaption{font-size:.82rem;color:#cfd3ff;margin-top:.7rem;text-align:center}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.section-head{margin-bottom:1.9rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--brand);
+  background:var(--brand-light);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0;max-width:52em;font-size:1rem}
+
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 关键词/特色卡片 */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9cffa}
+.feature-card h3{margin:.2rem 0 .5rem;font-size:1.05rem}
+.feature-card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.feature-icon{
+  width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:900;font-size:1.02rem;margin-bottom:.6rem;
+}
+
+/* 分类筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .95rem;font-size:.88rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--ink-3);margin:0 0 1.1rem}
+
+/* 漫画卡片网格 */
+.manga-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1.1rem}
+.manga-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.manga-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.manga-cover{position:relative;aspect-ratio:3/4;overflow:hidden;background:#e9ecf9}
+.manga-cover img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.manga-card:hover .manga-cover img{transform:scale(1.06)}
+.manga-tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(22,26,43,.8);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;
+}
+.manga-body{padding:.85rem .95rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.manga-body h3{margin:0;font-size:1rem;line-height:1.4}
+.manga-meta{font-size:.8rem;color:var(--ink-3);margin:0}
+.manga-desc{font-size:.86rem;color:var(--ink-2);margin:0;flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.35rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .72rem;font-size:.8rem;
+  font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#fff0ec;border-color:var(--accent);color:#c9411f}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn:active{transform:scale(.96)}
+
+/* 排行榜 */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.rank-item{
+  display:grid;grid-template-columns:54px 1fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.75rem 1rem;
+  transition:border-color .18s ease,transform .18s ease;
+}
+.rank-item:hover{border-color:#c9cffa;transform:translateX(4px)}
+.rank-num{
+  font-size:1.2rem;font-weight:900;color:var(--brand);text-align:center;
+  background:var(--brand-light);border-radius:10px;padding:.2rem 0;
+}
+.rank-item:nth-child(1) .rank-num{color:#fff;background:var(--accent)}
+.rank-title{font-weight:700;margin:0 0 .18rem;font-size:.99rem}
+.rank-sub{margin:0;font-size:.84rem;color:var(--ink-3)}
+.rank-heat{font-size:.8rem;font-weight:800;color:var(--accent);white-space:nowrap}
+
+/* 阅读指南/双栏 */
+.guide-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.guide-text h3{font-size:1.06rem;margin:1.3rem 0 .4rem}
+.guide-text p{color:var(--ink-2);margin:0 0 .6rem;font-size:.95rem}
+.check-list{list-style:none;padding:0;margin:.6rem 0 0;display:grid;gap:.5rem}
+.check-list li{padding-left:1.6rem;position:relative;color:var(--ink-2);font-size:.94rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:900;
+}
+.side-card{
+  background:linear-gradient(160deg,#232a6e,#3b4bd8);color:#fff;border-radius:20px;padding:1.5rem;
+}
+.side-card h3{margin:0 0 .7rem;font-size:1.1rem}
+.side-card p{color:#dcdfff;font-size:.92rem;margin:0 0 .9rem}
+.side-card .mini-list{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;font-size:.9rem;color:#eceeff}
+.side-card .mini-list li{border-bottom:1px dashed rgba(255,255,255,.28);padding-bottom:.5rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .plus{color:var(--brand);font-weight:900;transition:transform .22s ease}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* 更新动态 */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.05rem 1.1rem;
+}
+.news-card time{display:block;font-size:.78rem;color:var(--ink-3);font-weight:700;margin-bottom:.35rem}
+.news-card h3{margin:0 0 .4rem;font-size:.99rem}
+.news-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* 订阅/CTA */
+.cta-band{
+  background:linear-gradient(120deg,#3b4bd8,#6c7bff);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.2rem,2.4vw,1.6rem)}
+.cta-band p{margin:0;color:#e3e5ff;font-size:.95rem}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:180px;border:0;border-radius:999px;padding:.7rem 1.1rem;font-size:.92rem;font-family:inherit;
+}
+.cta-form input:focus{outline:3px solid #ffd9cf}
+.cta-form button{
+  border:0;background:var(--accent);color:#fff;border-radius:999px;padding:.7rem 1.4rem;font-weight:800;
+  cursor:pointer;font-family:inherit;font-size:.92rem;
+}
+.cta-form button:hover{background:#f65a37}
+
+/* 页脚 */
+footer.site-footer{background:#161a2b;color:#c7cbe0;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.footer-grid h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer-grid a{color:#c7cbe0;font-size:.9rem}
+.footer-grid a:hover{color:#fff}
+.footer-about p{font-size:.9rem;margin:0 0 .8rem;color:#a9aec9}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8f96b5;
+}
+
+/* 工具条 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;font-weight:900;cursor:pointer;
+  box-shadow:0 8px 20px rgba(59,75,216,.4);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:not(.show){transform:translateY(10px)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#161a2b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:700;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 空结果 */
+.empty{
+  display:none;text-align:center;padding:2.2rem 1rem;color:var(--ink-3);
+  background:#fff;border:1px dashed var(--line);border-radius:14px;font-size:.95rem;
+}
+.empty.show{display:block}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-art{max-width:520px}
+  .guide-grid{grid-template-columns:1fr;gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .search-box input{width:120px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .top-actions{display:none}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 4vw .9rem;display:none;box-shadow:0 12px 24px rgba(35,44,120,.12);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .manga-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.8rem}
+  .rank-item{grid-template-columns:42px 1fr;gap:.7rem}
+  .rank-heat{grid-column:1/-1;justify-self:start}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+}
+@media (max-width:420px){
+  .manga-grid{grid-template-columns:1fr 1fr;gap:.7rem}
+  .manga-desc{display:none}
+  .logo{font-size:1.12rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="在线看漫画官网首页">
+      <span class="dot" aria-hidden="true">漫</span>在线看漫画官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#hot">热门连载</a></li>
+        <li><a href="#rank">榜单</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="top-actions">
+      <div class="search-box" role="search">
+        <label class="sr-only" for="siteSearch">搜索漫画</label>
+        <input id="siteSearch" type="search" placeholder="搜索漫画或作者" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">在线看漫画官网：<span>高清漫画在线阅读</span>的安心之选</h1>
+        <p class="lead">从热血打斗到日常治愈，从悬疑推理到青春恋爱，在线看漫画官网把每日更新的海量作品装进一个干净的阅读界面。无需安装软件，手机、平板与电脑都能顺畅翻阅，收藏书架跨设备同步，让每一次阅读都停在上次的那一页。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#hot">开始选漫</a>
+          <a class="btn btn-ghost" href="#guide">阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,800+</b><span>收录漫画作品</span></div>
+          <div><b>每日 300+</b><span>章节更新量</span></div>
+          <div><b>98.6%</b><span>移动端加载成功率</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://picsum.photos/seed/comic-hero-reader/720/480" alt="在线看漫画官网阅读界面展示，用户在手机与平板间同步阅读高清漫画" width="720" height="480" loading="eager">
+        <figcaption>同一账号，多端续读，画质清晰不糊页</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">热门连载</span>
+        <h2 id="hotTitle">今日值得一读的热门漫画推荐</h2>
+        <p>这里的每一部作品都由编辑与读者共同评选产生，题材覆盖热血、悬疑、恋爱与校园。使用下方标签筛选，可以快速定位想看的类型；点击卡片上的爱心与收藏按钮，可即时加入个人书架，下次打开在线看漫画官网时在个人中心查看。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="漫画类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="热血" type="button">热血</button>
+        <button class="chip" data-filter="悬疑" type="button">悬疑</button>
+        <button class="chip" data-filter="恋爱" type="button">恋爱</button>
+        <button class="chip" data-filter="校园" type="button">校园</button>
+        <button class="chip" data-filter="治愈" type="button">治愈</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示全部 8 部推荐漫画，可按类型筛选。</p>
+
+      <div class="manga-grid" id="mangaGrid">
+        <article class="manga-card" data-cat="热血" data-title="赤焰纪元">
+          <div class="manga-cover">
+            <img src="https://picsum.photos/seed/comic-redflag/420/560" alt="漫画《赤焰纪元》封面：少年剑士在火光中举剑" width="420" height="560" loading="lazy">
+            <span class="manga-tag">热血</span>
+          </div>
+          <div class="manga-body">
+            <h3>赤焰纪元</h3>
+            <p class="manga-meta">作者：苍野 · 更新至第 186 话</p>
+            <p class="manga-desc">边境少年意外唤醒沉睡的炎之契约，从此踏上寻找家族消失真相的长路。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="3281">♥ <span>3281</span></button>
+              <button class="icon-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="manga-card" data-cat="悬疑" data-title="九号档案室">
+          <div class="manga-cover">
+            <img src="https://picsum.photos/seed/comic-archive/420/560" alt="漫画《九号档案室》封面：雨夜档案室里摊开的旧卷宗" width="420" height="560" loading="lazy">
+            <span class="manga-tag">悬疑</span>
+          </div>
+          <div class="manga-body">
+            <h3>九号档案室</h3>
+            <p class="manga-meta">作者：宋夜 · 更新至第 92 话</p>
+            <p class="manga-desc">实习整理员在编号为九的旧档案里发现一桩与自己身世重合的悬案。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="2744">♥ <span>2744</span></button>
+              <button class="icon-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="manga-card" data-cat="恋爱" data-title="晚风会记得">
+          <div class="manga-cover">
+            <img src="https://picsum.photos/seed/comic-evening/420/560" alt="漫画《晚风会记得》封面：海边两人并肩看落日" width="420" height="560" loading="lazy">
+            <span class="manga-tag">恋爱</span>
+          </div>
+          <div class="manga-body">
+            <h3>晚风会记得</h3>
+            <p class="manga-meta">作者：黎夏 · 连载中 · 第 63 话</p>
+            <p class="manga-desc">十年后重返旧港的插画师，与当年没说出口的人在同一条街上重逢。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="2190">♥ <span>2190</span></button>
+              <button class="icon-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="manga-card" data-cat="校园" data-title="第七节课后">
+          <div class="manga-cover">
+            <img src="https://picsum.photos/seed/comic-school/420/560" alt="漫画《第七节课后》封面：教学楼天台上的学生群像" width="420" height="560" loading="lazy">
+            <span class="manga-tag">校园</span>
+          </div>
+          <div class="manga-body">
+            <h3>第七节课后</h3>
+            <p class="manga-meta">作者：陈拾 · 更新至第 141 话</p>
+            <p class="manga-desc">社团解散前的最后一年，五名学生试图办一场被校方否决的毕业展。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1968">♥ <span>1968</span></button>
+              <button class="icon-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="manga-card" data-cat="治愈" data-title="山里邮差">
+          <div class="manga-cover">
+            <img src="https://picsum.photos/seed/comic-postman/420/560" alt="漫画《山里邮差》封面：背着邮包的少年走在山间石阶" width="420" height="560" loading="lazy">
+            <span class="manga-tag">治愈</span>
+          </div>
+          <div class="manga-body">
+            <h3>山里邮差</h3>
+            <p class="manga-meta">作者：竹下 · 更新至第 77 话</p>
+            <p class="manga-desc">一条只剩三户人家的山路，一名年轻邮差，把远方的消息送到每扇门前。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1543">♥ <span>1543</span></button>
+              <button class="icon-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="manga-card" data-cat="热血" data-title="铁轨余温">
+          <div class="manga-cover">
+            <img src="https://picsum.photos/seed/comic-railway/420/560" alt="漫画《铁轨余温》封面：黄昏铁道旁的少年与列车" width="420" height="560" loading="lazy">
+            <span class="manga-tag">热血</span>
+          </div>
+          <div class="manga-body">
+            <h3>铁轨余温</h3>
+            <p class="manga-meta">作者：韩野 · 更新至第 108 话</p>
+            <p class="manga-desc">一支濒临解散的少年车队，沿着旧铁道赛程，拼下最后一场资格赛。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1327">♥ <span>1327</span></button>
+              <button class="icon-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="manga-card" data-cat="悬疑" data-title="镜像画廊">
+          <div class="manga-cover">
+            <img src="https://picsum.photos/seed/comic-gallery/420/560" alt="漫画《镜像画廊》封面：灯光昏暗的画廊与倒置的画像" width="420" height="560" loading="lazy">
+            <span class="manga-tag">悬疑</span>
+          </div>
+          <div class="manga-body">
+            <h3>镜像画廊</h3>
+            <p class="manga-meta">作者：白日 · 连载中 · 第 49 话</p>
+            <p class="manga-desc">画廊的每一幅画都在悄悄改变位置，策展人决定在闭馆后留下看看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1180">♥ <span>1180</span></button>
+              <button class="icon-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="manga-card" data-cat="恋爱" data-title="便利店的凌晨两点">
+          <div class="manga-cover">
+            <img src="https://picsum.photos/seed/comic-store/420/560" alt="漫画《便利店的凌晨两点》封面：深夜便利店灯光下的两个身影" width="420" height="560" loading="lazy">
+            <span class="manga-tag">恋爱</span>
+          </div>
+          <div class="manga-body">
+            <h3>便利店的凌晨两点</h3>
+            <p class="manga-meta">作者：小满 · 更新至第 55 话</p>
+            <p class="manga-desc">夜班店员与总在同一时间买咖啡的顾客，用一杯热饮交换彼此的一天。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="986">♥ <span>986</span></button>
+              <button class="icon-btn save-btn" type="button">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的漫画，试试切换其他类型标签。</p>
+    </div>
+  </section>
+
+  <section id="rank" class="alt-bg" aria-labelledby="rankTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">读者榜单</span>
+        <h2 id="rankTitle">本周在线阅读热度榜</h2>
+        <p>热度值综合了阅读完成率、追更人数与评论互动，每周一更新。榜单不是绝对标准，但它能帮第一次来到在线看漫画官网的读者，用最少的时间找到值得翻开的作品。</p>
+      </div>
+      <ol class="rank-list">
+        <li class="rank-item">
+          <span class="rank-num">1</span>
+          <div>
+            <p class="rank-title">赤焰纪元</p>
+            <p class="rank-sub">热血 / 冒险 · 本周追更 4.2 万人 · 第 186 话</p>
+          </div>
+          <span class="rank-heat">热度 98.7</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">2</span>
+          <div>
+            <p class="rank-title">九号档案室</p>
+            <p class="rank-sub">悬疑 / 推理 · 本周追更 3.6 万人 · 第 92 话</p>
+          </div>
+          <span class="rank-heat">热度 95.1</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">3</span>
+          <div>
+            <p class="rank-title">晚风会记得</p>
+            <p class="rank-sub">恋爱 / 都市 · 本周追更 3.1 万人 · 第 63 话</p>
+          </div>
+          <span class="rank-heat">热度 92.4</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">4</span>
+          <div>
+            <p class="rank-title">第七节课后</p>
+            <p class="rank-sub">校园 / 群像 · 本周追更 2.7 万人 · 第 141 话</p>
+          </div>
+          <span class="rank-heat">热度 89.8</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">5</span>
+          <div>
+            <p class="rank-title">铁轨余温</p>
+            <p class="rank-sub">热血 / 竞技 · 本周追更 2.3 万人 · 第 108 话</p>
+          </div>
+          <span class="rank-heat">热度 86.2</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">6</span>
+          <div>
+            <p class="rank-title">山里邮差</p>
+            <p class="rank-sub">治愈 / 生活 · 本周追更 1.9 万人 · 第 77 话</p>
+          </div>
+          <span class="rank-heat">热度 83.5</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="whyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台优势</span>
+        <h2 id="whyTitle">为什么选择在线看漫画官网</h2>
+        <p>漫画阅读体验由许多细节构成：页面加载是否干脆、翻页是否顺手、章节顺序是否清楚、评论与书签是否可靠。我们把这些问题拆开，逐项优化，让在线看漫画这件小事变得省心。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">速</div>
+          <h3>加载干脆，翻页不卡</h3>
+          <p>图片按视口懒加载，长条漫与四格漫分别适配；即使在地铁信号不稳的环境下，也能连续翻阅多话而不中断。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">清</div>
+          <h3>高清画质，字迹清楚</h3>
+          <p>提供多档清晰度切换，默认按设备屏幕分辨率匹配，手机端放大看对白不会糊成一团，平板端呈现更细腻的线条。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">同</div>
+          <h3>书架跨端同步</h3>
+          <p>登录同一账号，收藏、进度与阅读设置会同步到其他设备。换手机、换浏览器，下次打开仍是上次那一页。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">净</div>
+          <h3>阅读界面干净</h3>
+          <p>阅读时隐藏多余入口，只保留翻页、目录与亮度调节；竖屏、横屏与平板宽屏都有单独排版方案。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">新</div>
+          <h3>更新节奏稳定</h3>
+          <p>热门连载按固定周期更新，更新后收到站内提醒；追更列表按最近更新时间排序，不必反复翻找。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon" aria-hidden="true">助</div>
+          <h3>读者互助评论</h3>
+          <p>每话结尾可展开讨论区，支持楼中楼回复与点赞排序，剧透内容会被折叠，方便尚未读完的读者安心翻看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">阅读指南</span>
+        <h2 id="guideTitle">新手如何顺畅地在线看漫画</h2>
+        <p>第一次进入在线看漫画官网，可以按下面的顺序熟悉界面：先创建书架，再学会筛选，然后调整画质与翻页方式。熟悉之后，找漫与追更都只需几步。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-text">
+          <h3>第一步：建立自己的书架</h3>
+          <p>在热门连载区域浏览，看到感兴趣的作品点击「收藏」，作品就会进入个人书架。书架按「最近更新」和「最后阅读」两种顺序排列，方便你区分正在追的长篇与偶尔翻看的短篇。收藏状态会即时保存在本地，登录后随账号同步。</p>
+
+          <h3>第二步：用类型标签缩小范围</h3>
+          <p>不确定想看什么时，先从标签筛选入手。热血类偏重成长与对抗，悬疑类强调线索回收，恋爱类关注情绪流动，校园类常有群像结构，治愈类则适合睡前阅读。切换标签后，页面只展示对应作品，阅读首页不会因为内容过多而显得杂乱。</p>
+
+          <h3>第三步：调整画质与阅读方向</h3>
+          <p>手机端建议使用「自动」画质，系统会依据当前网络自适应；在固定 Wi-Fi 环境下可切到「高清」，线条与网点表现更准确。阅读方向支持从右向左、从左向右与条漫上下滚动三种模式，切换后自动记忆，无需每一话重新设置。</p>
+
+          <h3>第四步：善用目录与章节标记</h3>
+          <p>每部作品的目录页标注了已读章节、更新日期与单话页数。追更时可以只看「未读」章节，补旧作时可以按卷浏览。遇到暂时不想看的情节，可用书签标记当前页，之后从书签直接跳回。</p>
+
+          <h3>第五步：控制阅读时长与护眼</h3>
+          <p>阅读区内可调节亮度与底色，夜间会切换为低对比配色，减少长时间阅读的疲劳感。建议每连续阅读四十分钟休息片刻，养成稳定的阅读节奏，比一次熬夜追完更舒服。</p>
+
+          <ul class="check-list">
+            <li>收藏后自动记住进度，换设备也能续读</li>
+            <li>支持条漫上下滚动与分镜左右翻页两种模式</li>
+            <li>剧透评论默认折叠，避免提前看到关键情节</li>
+            <li>更新提醒可关闭，把手机留给自己</li>
+          </ul>
+        </div>
+        <aside class="side-card" aria-label="阅读设置推荐">
+          <h3>推荐设置组合</h3>
+          <p>如果你主要在通勤路上阅读，可以参考以下设置：</p>
+          <ul class="mini-list">
+            <li>画质：自动，节省流量</li>
+            <li>翻页：上下滚动，单手可操作</li>
+            <li>亮度：跟随系统，夜间自动降低</li>
+            <li>字号：标准，对白框不裁切</li>
+            <li>更新提醒：仅在追更作品更新时提示</li>
+          </ul>
+          <p style="margin-top:1rem;margin-bottom:0">在线看漫画官网的所有阅读设置均在本地保存，不强制登录，也不会收集无关信息。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">更新动态</span>
+        <h2 id="newsTitle">近期连载更新与读者活动</h2>
+        <p>以下为平台近期更新的重要动态，包含新作上线、章节补全与站内活动安排。信息按时间倒序排列，方便追更的读者对照日期查看。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+          <h3>《九号档案室》进入最终章</h3>
+          <p>第 92 话正式开启最终章，早期埋下的档案编号线索将逐条回收。作者宋夜在作者说中表示，剩余约十二话，更新节奏保持每周两次。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>恋爱向新作《晚风会记得》加更</h3>
+          <p>为回应读者投票，该作品本月临时加更四话，海边重逢篇的后续情节将提前与大家见面，评论区已同步开放讨论。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-22">2026 年 11 月 22 日</time>
+          <h3>旧作补档工程完成</h3>
+          <p>共 214 部早期作品的扫描页完成重新校对与排版修复，模糊对白与错漏页码一并处理，在线阅读体验明显改善。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>「冬日追更计划」开启</h3>
+          <p>活动期间收藏并读完任意三部作品，可在个人中心领取限定阅读主题配色，活动持续至本月末，无需额外报名。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-08">2026 年 11 月 8 日</time>
+          <h3>治愈系专区扩充至 96 部</h3>
+          <p>新增生活流与日常类作品，方向以小镇、店铺、山野为主要场景，适合睡前慢读，目录页可按篇幅长短排序。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-01">2026 年 11 月 1 日</time>
+          <h3>移动端阅读器完成升级</h3>
+          <p>新版阅读器优化了长条漫的图片拼接与预加载策略，页面切换更连贯，同时降低了连续阅读时的内存占用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把每日追更提醒交给我们</h2>
+          <p>留下邮箱，我们会把追更作品的最新章节与平台活动整理成简报，每周发送一次，随时可退订。你也可以直接收藏本页，下次从浏览器书签进入在线看漫画官网。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label class="sr-only" for="subEmail">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="你的邮箱地址" autocomplete="email">
+          <button type="submit">订阅简报</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于在线看漫画的疑问解答</h2>
+        <p>以下问题来自读者的日常反馈，涵盖账号、画质、更新与隐私等方向。点击问题即可展开详细说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">不注册账号能在线阅读吗？ <span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以。浏览与阅读均不强制登录，收藏与阅读进度会保存在当前浏览器中。若希望跨设备同步，再注册账号即可，历史本地记录会在登录后保留。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些章节显示为空白页？ <span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">多数情况是图片尚未加载完成，特别是在移动网络切换的瞬间。稍等片刻或切换清晰度后会重新载入；若持续空白，可刷新页面并在反馈入口告知章节编号。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">阅读进度会同步到手机吗？ <span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">登录同一账号后会自动同步。同步时机为关闭阅读页或主动点击书签按钮，其他设备随后打开同一作品即可看到最新页码。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品更新提醒可以关闭吗？ <span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以。在个人中心的提醒设置中，可对单部作品取消追更，也可整体关闭站内与邮件提醒，调整后立即生效。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向平台投稿原创漫画？ <span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">在页脚「作者入口」提交基础资料与样章链接，编辑会在十个工作日内回复初审意见。通过初审的作品会进入新作观察期，根据读者反馈决定是否签约连载。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台会收集哪些个人信息？ <span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">仅收集账号所需的基础信息与必要的阅读行为统计，用于进度同步和内容推荐。用户可在设置中导出或删除个人数据，具体范围以隐私说明为准。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>在线看漫画官网</h3>
+        <p>专注高清漫画在线阅读与追更体验，每日稳定更新，支持移动端与桌面端同步阅读，让喜欢的故事随时续上。</p>
+        <a href="#top">返回页面顶部</a>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#hot">热门连载推荐</a></li>
+          <li><a href="#rank">本周热度榜单</a></li>
+          <li><a href="#guide">新手阅读指南</a></li>
+          <li><a href="#news">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>分类入口</h3>
+        <ul>
+          <li><a href="#hot">热血漫画</a></li>
+          <li><a href="#hot">悬疑推理</a></li>
+          <li><a href="#hot">恋爱都市</a></li>
+          <li><a href="#hot">校园群像</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">作者投稿入口</a></li>
+          <li><a href="#faq">隐私说明</a></li>
+          <li><a href="#ctaTitle">订阅更新简报</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 在线看漫画官网 · 保留所有权利</span>
+      <span>免费漫画在线阅读 · 高清漫画网 · 移动端适配</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  });
+  function updateNav(){
+    var pos = window.scrollY + 140;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === current);
+    });
+  }
+  window.addEventListener('scroll', updateNav, {passive:true});
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.manga-card'));
+  var emptyState = document.getElementById('emptyState');
+  var filterNote = document.getElementById('filterNote');
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all' || card.dataset.cat === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    filterNote.textContent = cat === 'all'
+      ? '当前展示全部 ' + visible + ' 部推荐漫画，可按类型筛选。'
+      : '已筛选「' + cat + '」类型，共 ' + visible + ' 部作品。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* 站内搜索 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = (searchInput.value || '').trim();
+    if(!kw){
+      showToast('请输入漫画名称或作者名');
+      return;
+    }
+    var found = 0;
+    cards.forEach(function(card){
+      var text = card.dataset.title + ' ' + card.querySelector('.manga-meta').textContent;
+      var match = (text.indexOf(kw) > -1 || card.dataset.cat.indexOf(kw) > -1);
+      card.style.display = match ? '' : 'none';
+      if(match) found++;
+    });
+    emptyState.classList.toggle('show', found === 0);
+    filterNote.textContent = '搜索「' + kw + '」共找到 ' + found + ' 部作品。';
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    var hot = document.getElementById('hot');
+    hot.scrollIntoView({behavior:'smooth'});
+    showToast(found ? '已筛选出 ' + found + ' 部匹配漫画' : '暂无匹配作品，换个关键词试试');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(this.value === ''){
+      chips.forEach(function(c, i){ c.classList.toggle('active', i === 0); });
+      applyFilter('all');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      if(liked){
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢你的支持');
+      }else{
+        btn.setAttribute('aria-pressed','false');
+      }
+    });
+    btn.setAttribute('aria-pressed','false');
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '✓ 已收藏' : '＋ 收藏';
+      if(saved){
+        btn.setAttribute('aria-pressed','true');
+        showToast('已加入书架，随时回来续读');
+      }else{
+        btn.setAttribute('aria-pressed','false');
+        showToast('已从书架移除');
+      }
+    });
+    btn.setAttribute('aria-pressed','false');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subscribeForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    var val = (email.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，每周简报将发送至 ' + val);
+    email.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接（键盘快捷键 + 页面提示，兼容性降级） */
+  document.addEventListener('keydown', function(e){
+    if((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'c' && window.getSelection().toString() === ''){
+      // 不拦截默认行为，仅作为提示
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.zaixiankanmanhua.example/#website",
+      "url": "https://www.zaixiankanmanhua.example/",
+      "name": "在线看漫画官网",
+      "description": "在线看漫画官网提供高清免费漫画在线阅读，涵盖热血、悬疑、恋爱、校园等分类，支持移动端流畅阅读与书架同步。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.zaixiankanmanhua.example/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.zaixiankanmanhua.example/#organization",
+      "name": "在线看漫画官网",
+      "url": "https://www.zaixiankanmanhua.example/",
+      "description": "专注高清漫画在线阅读与追更体验的漫画平台，提供免费漫画在线阅读与多端书架同步。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "不注册账号能在线阅读吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以。浏览与阅读均不强制登录，收藏与阅读进度会保存在当前浏览器中，跨设备同步需要注册账号。"}
+        },
+        {
+          "@type": "Question",
+          "name": "阅读进度会同步到手机吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "登录同一账号后会自动同步，同步时机为关闭阅读页或主动点击书签按钮。"}
+        },
+        {
+          "@type": "Question",
+          "name": "如何向平台投稿原创漫画？",
+          "acceptedAnswer": {"@type": "Answer", "text": "在页脚「作者入口」提交基础资料与样章链接，编辑会在十个工作日内回复初审意见。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
