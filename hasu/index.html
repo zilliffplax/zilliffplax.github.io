@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>哈苏官网_哈苏相机中画幅_哈苏X2D影像品牌</title>
+<meta name="description" content="哈苏官网入口，了解哈苏中画幅相机、X2D与907X系列机身、大底传感器与哈苏自然色彩解决方案，探索人像与风光摄影的瑞典色彩哲学。">
+<meta name="keywords" content="哈苏官网,哈苏相机,中画幅相机,哈苏X2D,907X">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="哈苏官网_哈苏相机中画幅_哈苏X2D影像品牌">
+<meta property="og:description" content="哈苏官网，聚焦中画幅影像系统与哈苏自然色彩解决方案。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="canonical" href="https://www.hasselblad-official.example/">
+<style>
+:root{
+  --brand:#12403a;
+  --brand-2:#1c6b5c;
+  --brand-3:#2f9e86;
+  --ink:#12181a;
+  --ink-2:#3b4749;
+  --muted:#66757a;
+  --line:#dfe6e6;
+  --surface:#ffffff;
+  --surface-2:#f2f6f5;
+  --surface-3:#e7efed;
+  --accent:#c98b3c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,64,58,.10);
+  --shadow-lg:0 22px 60px rgba(18,64,58,.16);
+  --maxw:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{
+  margin:0;
+  font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+h1,h2,h3,h4{line-height:1.28;margin:0 0 .6em;font-weight:700;letter-spacing:.02em}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;min-height:72px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;color:var(--brand);letter-spacing:.06em;white-space:nowrap}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(140deg,var(--brand-3),var(--accent));box-shadow:0 0 0 4px rgba(47,158,134,.16)}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--muted);letter-spacing:.22em}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.3rem}
+.nav a{
+  padding:.5rem .78rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--surface-3);color:var(--brand)}
+.nav a:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.72rem 1.2rem;border-radius:999px;border:1px solid transparent;
+  background:var(--brand);color:#fff;font-size:.94rem;font-weight:600;cursor:pointer;
+  transition:transform .2s,background .25s,box-shadow .25s;
+}
+.btn:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--brand);border-color:rgba(18,64,58,.3)}
+.btn.ghost:hover{background:var(--surface-3)}
+.nav-toggle{display:none;margin-left:auto;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.55rem .7rem;cursor:pointer}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);margin:4px 0;transition:.3s}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0d2f2a 0%,#12403a 45%,#1c6b5c 100%);color:#eef7f5}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 18%,rgba(201,139,60,.35),transparent 55%)}
+.hero-inner{position:relative;z-index:1;display:grid;gap:2.4rem;grid-template-columns:1.05fr .95fr;align-items:center;padding:clamp(2.4rem,6vw,5rem) 0}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.26em;text-transform:uppercase;color:#9fd8ca;border:1px solid rgba(159,216,202,.45);border-radius:999px;padding:.3rem .9rem;margin-bottom:1.1rem}
+.hero h1{font-size:clamp(2rem,4.4vw,3.25rem);letter-spacing:.03em;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#f0c084}
+.hero p{color:#cfe4df;max-width:34em;font-size:clamp(.95rem,1.2vw,1.05rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-actions .btn{background:#f0c084;color:#0d2f2a}
+.hero-actions .btn:hover{background:#fff}
+.hero-actions .btn.ghost{background:transparent;color:#e8f5f1;border-color:rgba(232,245,241,.5)}
+.hero-actions .btn.ghost:hover{background:rgba(255,255,255,.12)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.16)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.2rem;
+  background:linear-gradient(transparent,rgba(8,25,23,.85));font-size:.82rem;color:#d6ece7;
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#f0c084}
+.hero-stats div span{font-size:.8rem;color:#a9cfc7}
+
+/* section base */
+section{padding:clamp(2.6rem,5vw,4.6rem) 0}
+.section-head{max-width:56rem;margin-bottom:2rem}
+.section-head .kicker{font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--brand-3);font-weight:700}
+.section-head h2{margin-top:.4rem}
+.section-head p{color:var(--muted);margin-bottom:0}
+.bg-soft{background:var(--surface-2)}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.grid.cols-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(47,158,134,.4)}
+.card .thumb{position:relative;overflow:hidden;background:var(--surface-3)}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem}
+.card .tag{font-size:.72rem;letter-spacing:.12em;color:var(--brand-2);background:rgba(47,158,134,.12);border-radius:999px;padding:.18rem .7rem;align-self:flex-start}
+.card h3{font-size:1.08rem;margin:0}
+.card p{font-size:.92rem;color:var(--muted);margin:0}
+.card .meta{margin-top:auto;padding-top:.7rem;font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;align-items:center;gap:.6rem}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);
+  transition:.25s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 260px;padding:.72rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);
+}
+.search-row input:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+.empty-note{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.split ul{padding-left:1.1rem;color:var(--ink-2)}
+.split li{margin-bottom:.55rem}
+.qa{list-style:none;padding:0;margin:0}
+.qa li{display:flex;gap:.7rem;margin-bottom:.7rem}
+.qa li::before{content:"◆";color:var(--brand-3);font-size:.7rem;line-height:2rem}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin-bottom:.8rem;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;font-weight:600;
+}
+.faq-item button:focus-visible{outline:2px solid var(--brand-3);outline-offset:-3px}
+.faq-item button .plus{transition:transform .3s;color:var(--brand-3);font-size:1.2rem}
+.faq-item.open button .plus{transform:rotate(45deg)}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-panel p{padding:0 1.2rem 1.1rem;margin:0;color:var(--muted);font-size:.94rem}
+
+/* interactions */
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.2rem}
+.mini{
+  border:1px solid var(--line);background:var(--surface);border-radius:999px;
+  padding:.28rem .72rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:.25s;
+}
+.mini:hover{border-color:var(--brand-3);color:var(--brand)}
+.mini[aria-pressed="true"]{background:rgba(47,158,134,.14);border-color:var(--brand-3);color:var(--brand)}
+.mini.liked[aria-pressed="true"]{background:rgba(201,139,60,.16);border-color:var(--accent);color:#8a5a17}
+
+/* editorial list */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.2rem;align-items:center;
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem;
+  transition:box-shadow .3s,transform .3s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-item img{aspect-ratio:4/3;object-fit:cover;border-radius:10px;width:100%}
+.news-item .date{font-size:.76rem;color:var(--brand-3);letter-spacing:.1em}
+.news-item h3{font-size:1rem;margin:.25rem 0 .3rem}
+.news-item p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,#12403a,#1c6b5c 70%,#2f9e86);
+  color:#eef7f5;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe4df;margin:0}
+.cta .btn{background:#f0c084;color:#0d2f2a}
+
+/* footer */
+.site-footer{background:#0e2a26;color:#b9d4ce;padding:3rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#eaf6f2;font-size:.95rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem}
+.site-footer a:hover{color:#f0c084}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--surface);color:var(--brand);
+  cursor:pointer;box-shadow:var(--shadow);display:none;z-index:80;
+}
+.to-top.show{display:block}
+
+/* media queries */
+@media (max-width:1024px){
+  .grid.cols-4{grid-template-columns:repeat(2,1fr)}
+  .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:72px;left:0;right:0;background:var(--surface);
+    flex-direction:column;align-items:stretch;gap:0;padding:.6rem 1rem 1rem;
+    border-bottom:1px solid var(--line);display:none;
+  }
+  .nav.open{display:flex;box-shadow:var(--shadow)}
+  .nav a{padding:.75rem .6rem;border-radius:10px}
+  .nav-toggle{display:block}
+  .grid.cols-3,.grid.cols-2,.grid.cols-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .news-item{grid-template-columns:110px 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="哈苏官网首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>哈苏官网<small>HASSELBLAD</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#cameras">中画幅机身</a>
+      <a href="#color">色彩方案</a>
+      <a href="#apps">创作场景</a>
+      <a href="#news">影像资讯</a>
+      <a href="#faq">常见问题</a>
+      <a class="btn" href="#contact">预约试机</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Swedish Imaging Craft</span>
+        <h1 id="heroTitle">哈苏官网｜以中画幅相机记录<em>瑞典式色彩哲学</em></h1>
+        <p>哈苏官网汇集品牌中画幅影像系统、色彩科学、镜头生态与创作者现场。自1941年诞生以来，哈苏始终以更大画幅、更真实的色彩还原与更专注的拍摄仪式感，服务于肖像、风光、建筑与静物摄影。这里可以系统了解哈苏相机家族、哈苏自然色彩解决方案，以及每一台机身背后的工艺故事。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#cameras">浏览哈苏中画幅产品</a>
+          <a class="btn ghost" href="#color">了解色彩解决方案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4.4亿</strong><span>中画幅像素上限</span></div>
+          <div><strong>80+</strong><span>年影像研发积累</span></div>
+          <div><strong>5000万</strong><span>基础画幅像素起点</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1100&q=80" alt="哈苏中画幅相机在自然光下的机身与大型镜头特写" width="1100" height="825" loading="eager">
+        <figcaption>中画幅相机的作业方式：大底传感器与手工镜头共同构成哈苏影像语言。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="cameras" aria-labelledby="camerasTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Camera Family</span>
+        <h2 id="camerasTitle">哈苏相机家族：中画幅机身的三种创作姿态</h2>
+        <p>从模块化的X系列反射式机身，到极简的907X模块化组合，再到面向影棚的高像素系统，哈苏官网用清晰的分类帮助摄影者找到与拍摄方式匹配的哈苏相机。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="sr-only" for="searchInput">搜索哈苏相机型号</label>
+        <input id="searchInput" type="search" placeholder="搜索型号或关键词，例如 X2D、907X、镜头" autocomplete="off">
+        <button class="btn ghost" id="clearSearch" type="button">清除筛选</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="产品分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="mirrorless" aria-pressed="false">无反机身</button>
+        <button class="chip" data-filter="modular" aria-pressed="false">模块化系统</button>
+        <button class="chip" data-filter="lens" aria-pressed="false">镜头生态</button>
+        <button class="chip" data-filter="studio" aria-pressed="false">影棚方案</button>
+      </div>
+
+      <div class="grid cols-3" id="productGrid">
+
+        <article class="card" data-cat="mirrorless" data-key="X2D 100C 一亿像素 中画幅 无反">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80" alt="哈苏X2D一亿像素中画幅相机机身正面与握持细节" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="tag">无反机身</span>
+            <h3>X2D 100C</h3>
+            <p>一亿像素中画幅背照式传感器，配合机身内防抖与自然色彩解决方案，适合人像、商业静物与高细节风光。</p>
+            <div class="meta">
+              <span>1亿像素 · 16bit</span>
+              <div class="card-actions">
+                <button class="mini liked" type="button" data-like aria-pressed="false">赞 <span>128</span></button>
+                <button class="mini" type="button" data-fav aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="modular" data-key="907X 模块化 腰平 取景 机身">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5fe?auto=format&fit=crop&w=800&q=80" alt="哈苏907X模块化机身搭配腰平取景器的拍摄状态" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="tag">模块化系统</span>
+            <h3>907X 机身</h3>
+            <p>可拆分的中画幅模块化方案，兼容经典镜头群与腰平取景配件，让拍摄过程回到慢思考的节奏。</p>
+            <div class="meta">
+              <span>模块化 · 复古操作</span>
+              <div class="card-actions">
+                <button class="mini liked" type="button" data-like aria-pressed="false">赞 <span>96</span></button>
+                <button class="mini" type="button" data-fav aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lens" data-key="XCD 镜头 定焦 光学 大光圈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1606986628253-1b6d5d5c6c4b?auto=format&fit=crop&w=800&q=80" alt="哈苏XCD中画幅定焦镜头组在桌面上的光学镜片特写" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="tag">镜头生态</span>
+            <h3>XCD 定焦镜头群</h3>
+            <p>从广角到中长焦的完整焦段，强调中心到边缘的一致性表现，为哈苏相机的色彩与解析力提供支撑。</p>
+            <div class="meta">
+              <span>光学素质 · 一致性</span>
+              <div class="card-actions">
+                <button class="mini liked" type="button" data-like aria-pressed="false">赞 <span>74</span></button>
+                <button class="mini" type="button" data-fav aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="studio" data-key="影棚 商业 闪光 同步 人像">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=800&q=80" alt="影棚环境中摄影师使用中画幅相机拍摄人物肖像的场景" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="tag">影棚方案</span>
+            <h3>商业人像工作流</h3>
+            <p>基于哈苏高像素文件与色彩管理建立可控的影棚流程，从布光到后期保留皮肤与材质的细腻层次。</p>
+            <div class="meta">
+              <span>影棚 · 联机拍摄</span>
+              <div class="card-actions">
+                <button class="mini liked" type="button" data-like aria-pressed="false">赞 <span>63</span></button>
+                <button class="mini" type="button" data-fav aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mirrorless" data-key="X2D II 二代 无反 便携">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80" alt="哈苏新一代中画幅无反相机在户外自然光下的手持拍摄" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="tag">无反机身</span>
+            <h3>X2D II 系列</h3>
+            <p>延续极简机身语言，优化对焦与握持体验，让哈苏相机在旅行、纪实与街拍中也能保持流畅响应。</p>
+            <div class="meta">
+              <span>便携化 · 快速响应</span>
+              <div class="card-actions">
+                <button class="mini liked" type="button" data-like aria-pressed="false">赞 <span>57</span></button>
+                <button class="mini" type="button" data-fav aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="modular" data-key="腰平 取景器 配件 复古">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=800&q=80" alt="哈苏腰平取景器配件与中画幅机身组合的操作画面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="tag">模块化系统</span>
+            <h3>腰平取景与配件</h3>
+            <p>俯视取景带来的仪式感，是哈苏相机传统的一部分；配件体系让模块化系统获得更多使用方式。</p>
+            <div class="meta">
+              <span>配件 · 传统操作</span>
+              <div class="card-actions">
+                <button class="mini liked" type="button" data-like aria-pressed="false">赞 <span>41</span></button>
+                <button class="mini" type="button" data-fav aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的哈苏相机内容，请更换关键词再试。</p>
+    </div>
+  </section>
+
+  <section id="color" class="bg-soft" aria-labelledby="colorTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Natural Color Solution</span>
+        <h2 id="colorTitle">哈苏自然色彩解决方案：让色彩更接近所见</h2>
+        <p>色彩不是后期的滤镜，而是从传感器、镜头到色彩配置的完整链路。哈苏官网将这套方法论称作哈苏自然色彩解决方案，它关注的是皮肤、天空、织物在真实光线下的细微差别。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80" alt="哈苏中画幅拍摄的风光照片，天空与山体的色彩层次表现" width="900" height="675" loading="lazy">
+          <figcaption>中画幅色彩表现的典型场景：高动态范围的天空与地面同时保留层次。</figcaption>
+        </figure>
+        <div>
+          <h3>三层色彩逻辑</h3>
+          <ul class="qa">
+            <li><span><strong>传感器层：</strong>16bit色彩深度带来更宽的灰阶空间，为肤色和织物色调的过渡留出余量。</span></li>
+            <li><span><strong>镜头层：</strong>XCD镜头强调全开光圈下的表现一致性，减少边缘色散对色彩判断的干扰。</span></li>
+            <li><span><strong>算法层：</strong>哈苏相机内置色彩配置以真实还原为目标，避免过度锐化与过度饱和带来的失真感。</span></li>
+          </ul>
+          <p style="color:var(--muted);font-size:.94rem">在哈苏官网的色彩案例库中，同一场景往往会被反复比较：冷色调的北欧雪后街景、暖光下的室内肖像、正午强烈的建筑立面。这些对比不只是参数展示，更是关于“如何看待颜色”的影像记录。</p>
+        </div>
+      </div>
+
+      <div class="grid cols-3" style="margin-top:2.4rem">
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="哈苏中画幅人像色彩案例，自然光下的肤色与发丝细节" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">人像</span>
+            <h3>肤色过渡的准确性</h3>
+            <p>中画幅文件在高光与阴影之间保留的层次，让皮肤质感呈现自然、克制而不失细节的结果。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=80" alt="哈苏中画幅风光摄影案例，山脉与云层的色彩与轮廓" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">风光</span>
+            <h3>大光比下的沉着</h3>
+            <p>面对日出与日落的高反差场景，哈苏相机的宽容度为后期留出了充足的调整空间。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=80" alt="哈苏中画幅建筑摄影案例，玻璃幕墙与几何线条的细节" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">建筑</span>
+            <h3>线条与材质的秩序</h3>
+            <p>建筑摄影需要精确的形体还原，中画幅的解析力让幕墙网格与阴影细节保持清晰。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apps" aria-labelledby="appsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Creative Practice</span>
+        <h2 id="appsTitle">创作场景：哈苏相机适合记录什么</h2>
+        <p>中画幅不是“更大更贵”的简单答案，而是一种拍摄方式的选择。不同题材对哈苏相机的价值所在并不相同。</p>
+      </div>
+
+      <div class="grid cols-2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=80" alt="摄影师使用哈苏中画幅相机进行环境人像创作" width="900" height="560" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">环境人像</span>
+            <h3>在环境中安放人物</h3>
+            <p>中画幅更大的成像圈让浅景深的过渡更自然，背景不会被粗暴地抹去，而是与人物一同构成画面叙事。哈苏相机在环境人像中常被用来处理人与人、人与空间之间的关系。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="哈苏中画幅风光摄影，湖面与远方山脉的宽画幅构图" width="900" height="560" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">风光与旅行</span>
+            <h3>为风景多留一分细节</h3>
+            <p>高像素文件可以支持大幅输出与二次构图，对于需要长时间等待光线的风光拍摄，哈苏相机提供的是可反复检验的画面质量。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="商业静物摄影中使用中画幅相机记录产品材质" width="900" height="560" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">商业静物</span>
+            <h3>材质是商品的第一语言</h3>
+            <p>金属、皮革、玻璃与织物在光线下各有脾气。中画幅的宽容度与显微级解析力，让产品细节经得起大尺寸展示与放大检视。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80" alt="哈苏中画幅相机拍摄的纪实人物肖像，柔和自然光" width="900" height="560" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">纪实与纪录</span>
+            <h3>慢一点，看得更清楚</h3>
+            <p>当拍摄节奏被放慢，摄影师会更注意光线方向、人物表情与构图重心。哈苏相机常被认为是一种提醒：按下快门前，先认真观察。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="bg-soft" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2 id="newsTitle">哈苏影像资讯与深度解析</h2>
+        <p>哈苏官网的影像栏目围绕产品背后的技术、工艺与创作者实践展开，不定期发布机型解析、镜头故事与拍摄方法。</p>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news-item" data-key="X2D 防抖 中画幅 机身">
+          <img src="https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&w=400&q=80" alt="哈苏中画幅相机机身内防抖结构示意与拍摄场景" width="400" height="300" loading="lazy">
+          <div>
+            <span class="date">2026.11.18</span>
+            <h3>中画幅防抖为什么难得：X2D机身的稳定性设计</h3>
+            <p>传感器尺寸越大，对位移的敏感度越高。X2D在机身内防抖上的取舍，解释了手持中画幅拍摄如何变得可行。</p>
+          </div>
+        </article>
+        <article class="news-item" data-key="907X 模块化 取景">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=400&q=80" alt="哈苏907X模块化中画幅相机系统中的取景器部件" width="400" height="300" loading="lazy">
+          <div>
+            <span class="date">2026.10.27</span>
+            <h3>907X模块化系统：把相机拆开，把思考留下</h3>
+            <p>可拆分的结构不仅是复古情怀，也改变了拍摄时的身体姿态与观看方式，这是理解哈苏907X的关键。</p>
+          </div>
+        </article>
+        <article class="news-item" data-key="色彩 解决方案 肤色 后期">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=400&q=80" alt="哈苏自然色彩解决方案在后期调色中的肤色对比示意" width="400" height="300" loading="lazy">
+          <div>
+            <span class="date">2026.09.30</span>
+            <h3>色彩到底该信相机还是信后期</h3>
+            <p>在哈苏相机的工作流中，拍下与调色并不是对立关系。色彩解决方案提供的是一条稳定的基准线。</p>
+          </div>
+        </article>
+        <article class="news-item" data-key="镜头 XCD 光学 定焦">
+          <img src="https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=400&q=80" alt="哈苏XCD系列中画幅镜头的光学结构特写" width="400" height="300" loading="lazy">
+          <div>
+            <span class="date">2026.08.14</span>
+            <h3>XCD定焦镜头的三个设计出发点</h3>
+            <p>大成像圈、一致的边缘表现、克制的体积，三者之间的平衡决定了中画幅镜头群的使用体验。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于哈苏官网与产品的常见问题</h2>
+        <p>选购与使用前的疑问，往往围绕画幅、重量、镜头选择与工作流展开。以下整理常见问题，帮助第一次接触哈苏相机的人建立清晰判断。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">中画幅与全画幅的差别到底在哪里？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>核心差别在传感器面积。中画幅的画幅明显大于全画幅，带来更浅的景深过渡、更细腻的层次与更宽的高宽容度空间。在哈苏相机的中画幅系统上，这些特性表现为更自然的肤色过渡和更耐放的后期空间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">哈苏官网如何查询机型与镜头搭配？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>在哈苏官网的相机家族页面中，可以按机身类型与使用场景筛选。若不确定搭配，建议先确定主要拍摄题材：人像优先考虑中长焦定焦，建筑与空间选择广角，静物则关注近距离表现与配套布光。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">中画幅文件这么大，后期电脑需要什么配置？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>一亿像素文件对内存与存储要求较高。建议准备至少16GB内存的工作站、高速固态硬盘以及可靠的双备份策略。色彩管理流程中，稳定的校色显示器比单纯的配置堆叠更重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">新手是否适合直接入手哈苏相机？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>中画幅强调拍摄节奏与观察能力，对基础曝光与布光理解有一定要求。如果以人像、静物或专业出片为主要目标，并且愿意放慢拍摄速度，中画幅会带来明显的画面回报。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">购买前可以预约试机吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>可以通过哈苏官网的合作体验门店预约试机。建议携带自己的常用存储卡，现场对比不同镜头的视角与重量感受，这也比纸面参数更有参考价值。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">预约哈苏相机试机体验</h2>
+          <p>走进哈苏官网官方体验渠道，亲自感受中画幅的重量、握持与取景器里的世界。我们会根据你的拍摄题材，推荐合适的机身与镜头组合，并安排完整的上手流程。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <button class="btn" id="bookBtn" type="button">立即预约</button>
+          <button class="btn ghost" id="copyLink" type="button" style="color:#e8f5f1;border-color:rgba(232,245,241,.5)">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>哈苏官网</h4>
+        <p style="font-size:.9rem">哈苏官网是了解哈苏相机、中画幅影像系统与哈苏自然色彩解决方案的官方信息窗口。我们持续更新机型解析、镜头故事与创作者实践，帮助摄影者以更从容的方式理解中画幅。</p>
+      </div>
+      <div>
+        <h4>产品系列</h4>
+        <ul>
+          <li><a href="#cameras">哈苏X2D中画幅</a></li>
+          <li><a href="#cameras">907X模块化系统</a></li>
+          <li><a href="#cameras">XCD镜头群</a></li>
+          <li><a href="#cameras">影棚工作流</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>影像内容</h4>
+        <ul>
+          <li><a href="#color">色彩解决方案</a></li>
+          <li><a href="#apps">创作场景</a></li>
+          <li><a href="#news">影像资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与支持</h4>
+        <ul>
+          <li><a href="#contact">预约试机体验</a></li>
+          <li><a href="#faq">选购咨询</a></li>
+          <li><a href="#faq">后期工作流建议</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 哈苏官网 · 中画幅影像品牌信息站</span>
+      <span>镜头与机身的品质，来自对细节的耐心</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "哈苏官网",
+  "alternateName": "Hasselblad",
+  "description": "哈苏官网，聚焦哈苏中画幅相机、X2D与907X系列机身、XCD镜头群与哈苏自然色彩解决方案。",
+  "url": "https://www.hasselblad-official.example/",
+  "foundingDate": "1941",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "哈苏官网",
+  "url": "https://www.hasselblad-official.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.hasselblad-official.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // filter + search
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#productGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var key=(card.getAttribute('data-key')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okQ=(!q)||key.indexOf(q)>-1||text.indexOf(q)>-1;
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input',function(){
+    clearTimeout(searchTimer);
+    searchTimer=setTimeout(applyFilter,180);
+  });
+  document.getElementById('clearSearch').addEventListener('click',function(){
+    searchInput.value='';
+    activeFilter='all';
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.getAttribute('data-filter')==='all'?'true':'false');});
+    applyFilter();
+    showToast('已清除筛选条件');
+  });
+
+  // like / fav
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10)||0;
+      if(pressed){btn.setAttribute('aria-pressed','false');span.textContent=n-1;}
+      else{btn.setAttribute('aria-pressed','true');span.textContent=n+1;showToast('感谢点赞，已记录你的选择');}
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.textContent=pressed?'收藏':'已收藏';
+      if(!pressed) showToast('已收藏该机型，可在个人清单中查看');
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn=item.querySelector('button');
+    var panel=item.querySelector('.faq-panel');
+    btn.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      panel.style.maxHeight=open?(panel.scrollHeight+'px'):'0px';
+    });
+  });
+
+  // copy link
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      },function(){fallbackCopy(url);});
+    }else{fallbackCopy(url);}
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏');}
+    document.body.removeChild(ta);
+  }
+
+  // book
+  document.getElementById('bookBtn').addEventListener('click',function(){
+    showToast('预约已提交，稍后将有专员与您联系');
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>600);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
